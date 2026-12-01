@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T22:04:15Z",
+  "generated": "2026-12-01T10:34:38Z",
   "image": "grafana",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.1.1_6",
       "arch": "aarch64",
-      "generated": "2026-11-29T22:02:16Z",
+      "generated": "2026-12-01T10:32:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           }
         ],
         "go": [
@@ -3139,7 +3139,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.1.1_6",
       "arch": "aarch64",
-      "generated": "2026-11-29T22:02:20Z",
+      "generated": "2026-12-01T10:32:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3428,7 +3428,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           }
         ],
         "go": [
