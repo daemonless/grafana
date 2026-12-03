@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T09:12:49Z",
+  "generated": "2026-12-03T09:54:16Z",
   "image": "grafana",
   "tags": {
     "pkg-amd64": {
-      "app_version": "13.1.1_6",
+      "app_version": "13.1.1_7",
       "arch": "amd64",
-      "generated": "2026-11-29T21:30:44Z",
+      "generated": "2026-12-03T09:53:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "AGPLv3"
             ],
             "name": "grafana",
-            "version": "13.1.1_6"
+            "version": "13.1.1_7"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           }
         ],
         "go": [
