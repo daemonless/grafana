@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T09:54:16Z",
+  "generated": "2026-12-11T17:28:06Z",
   "image": "grafana",
   "tags": {
     "pkg-amd64": {
-      "app_version": "13.1.1_7",
+      "app_version": "13.1.1_8",
       "arch": "amd64",
-      "generated": "2026-12-03T09:53:15Z",
+      "generated": "2026-12-11T17:26:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,21 +266,21 @@
               "AGPLv3"
             ],
             "name": "grafana",
-            "version": "13.1.1_7"
+            "version": "13.1.1_8"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -3036,7 +3036,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "xorm.io/builder",
