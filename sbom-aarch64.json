@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T23:46:09Z",
+  "generated": "2026-12-14T01:48:32Z",
   "image": "grafana",
   "tags": {
     "pkg-aarch64": {
       "app_version": "13.1.1_7",
       "arch": "aarch64",
-      "generated": "2026-12-11T23:43:40Z",
+      "generated": "2026-12-14T01:45:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3139,7 +3139,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.1.1_7",
       "arch": "aarch64",
-      "generated": "2026-12-11T23:43:45Z",
+      "generated": "2026-12-14T01:45:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
