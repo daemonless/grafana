@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T01:48:32Z",
+  "generated": "2026-12-16T12:10:28Z",
   "image": "grafana",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "13.1.1_7",
+      "app_version": "13.1.1_8",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:45:50Z",
+      "generated": "2026-12-16T12:07:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "AGPLv3"
             ],
             "name": "grafana",
-            "version": "13.1.1_7"
+            "version": "13.1.1_8"
           },
           {
             "licenses": [
@@ -3036,7 +3036,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "xorm.io/builder",
@@ -3139,7 +3139,7 @@
     "pkg-latest-aarch64": {
       "app_version": "13.1.1_7",
       "arch": "aarch64",
-      "generated": "2026-12-14T01:45:55Z",
+      "generated": "2026-12-16T12:07:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
