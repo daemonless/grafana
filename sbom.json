@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T22:54:53Z",
+  "generated": "2026-12-19T09:53:02Z",
   "image": "grafana",
   "tags": {
     "pkg-amd64": {
       "app_version": "13.1.1_8",
       "arch": "amd64",
-      "generated": "2026-12-11T17:26:55Z",
+      "generated": "2026-12-19T09:39:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -3139,7 +3139,7 @@
     "pkg-latest-amd64": {
       "app_version": "13.1.1_8",
       "arch": "amd64",
-      "generated": "2026-12-13T22:53:47Z",
+      "generated": "2026-12-19T09:44:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3386,7 +3386,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
