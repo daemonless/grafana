@@ -25,13 +25,14 @@ LABEL org.opencontainers.image.title="Grafana" \
       io.daemonless.packages="${PACKAGES}" \
       io.daemonless.pkg-name="${PKG_NAME}"
 
-# Install grafana
-RUN pkg update && \
+# Install grafana (drop webpack JS source maps via pkg-slim — unused at runtime, ~300 MiB)
+RUN pkg-slim enable --ignore '/usr/local/share/grafana/public/*.map' && \
+    pkg update && \
     pkg install -y ${PACKAGES} && \
     mkdir -p /app && \
     pkg query '%v' ${PKG_NAME} > /app/version && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Copy root filesystem
 COPY root/ /
