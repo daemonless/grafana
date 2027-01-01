@@ -3,7 +3,7 @@ name: grafana
 x-daemonless:
   title: "Grafana"
   icon: ":simple-grafana:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
-  category: "Network"
+  category: "Monitoring"
   description: "Grafana is an open source and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more."
   upstream_url: "https://github.com/grafana/grafana"
   web_url: "https://grafana.com/grafana/"
